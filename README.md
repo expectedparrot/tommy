@@ -8,6 +8,8 @@
 
 Templates contain simulation behavior. Deals contain supplied facts. A practice combines them without silently turning agent inference into deal history.
 
+Planning a study with Tommy? Read the [workflow guide](GUIDE.md) before drafting the plan. It is available before installation.
+
 ## Agent control loop
 
 An agent can navigate the complete workflow from these two commands:
